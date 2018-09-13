@@ -1,3 +1,5 @@
+Please refer to official guide for full explanation [https://angular.io/guide/styleguide#style-guide](https://angular.io/guide/styleguide#style-guide) 
+
 **General**
 1.	All files service/components should have single responsibility principle (SRP)
 2.	Limit 400 lines code per file 
